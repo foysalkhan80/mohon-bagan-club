@@ -15,16 +15,6 @@ a {
   text-decoration: none;
 }
 
-button {
-  cursor: pointer;
-}
-
-.container {
-  width: 90%;
-  max-width: 1200px;
-  margin: auto;
-}
-
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -46,10 +36,6 @@ button {
   flex-wrap: wrap;
 }
 
-.nav-links a:hover {
-  color: #d8b45a;
-}
-
 .hero {
   padding: 100px 20px;
   text-align: center;
@@ -57,13 +43,8 @@ button {
 }
 
 .hero h1 {
-  font-size: clamp(35px, 6vw, 65px);
   color: #e2c16d;
-}
-
-.hero p {
-  color: #c8b9db;
-  font-size: 18px;
+  font-size: clamp(35px, 6vw, 65px);
 }
 
 .section {
@@ -71,7 +52,8 @@ button {
   text-align: center;
 }
 
-.section h2 {
+.section h2,
+.sport-card h3 {
   color: #e2c16d;
 }
 
@@ -87,16 +69,6 @@ button {
   border: 1px solid #49305f;
   border-radius: 16px;
   padding: 35px 20px;
-  transition: 0.3s;
-}
-
-.sport-card:hover {
-  transform: translateY(-6px);
-  border-color: #d8b45a;
-}
-
-.sport-card h3 {
-  color: #d8b45a;
 }
 
 .footer {
@@ -104,21 +76,11 @@ button {
   padding: 30px;
   text-align: center;
   color: #aaa;
-  border-top: 1px solid #38234f;
 }
 
 @media(max-width: 600px) {
   .navbar {
     flex-direction: column;
     gap: 18px;
-  }
-
-  .nav-links {
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .hero {
-    padding: 65px 15px;
   }
 }
